@@ -43,7 +43,8 @@ add_executable(uin-campus app/main.cpp)
 target_link_libraries(uin-campus PRIVATE uincampus_core uincampus_options)
 add_executable(carnet tp4/carnet.cpp)
 target_link_libraries(carnet PRIVATE uincampus_core uincampus_options)
-
+add_executable(carte-campus tp7/main.cpp tp7/carte_campus.cpp)
+target_link_libraries(carte-campus PRIVATE uincampus_options)
 
 
 
