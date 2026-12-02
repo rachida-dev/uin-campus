@@ -11,6 +11,8 @@ class Note {
 public:
     /// @throws std::invalid_argument si la valeur est hors de [noteMin ; noteMax]
     explicit Note(double valeur);
+   /// Construit une note sur 20 à partir d'une note sur un autre bareme (ex. 45 sur 60 'n 15).
+   [[nodiscard]] static Note depuisBareme(double valeur, double bareme);
 
     [[nodiscard]] double valeur() const { return valeur_;}
     [[nodiscard]] bool estValidante() const { return valeur_ >= seuilValidation; }

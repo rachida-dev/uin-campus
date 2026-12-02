@@ -13,4 +13,12 @@ Note::Note(double valeur) : valeur_{valeur}
     }
 }
 
+Note Note::depuisBareme(double valeur, double bareme)
+{
+    if (!(bareme > 0.0)) {
+        throw std::invalid_argument(std::format("Bareme invalide : {}", bareme));
+    }
+    return Note{valeur * noteMax / bareme};
+}
+
 } // namespace uin
